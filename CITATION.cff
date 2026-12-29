@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the version you used."
+type: dataset
+title: "Ayurvedic Herbs Open Reference Dataset (India)"
+authors:
+  - name: "Pansari Pro"
+    website: "https://pansaripro.com"
+repository-code: "https://github.com/pansaripro/ayurvedic-herbs-open-dataset"
+url: "https://pansaripro.com"
+license: CC-BY-4.0
+date-released: "2026-12-30"
+version: "1.0.0"
+keywords:
+  - ayurveda
+  - herbs
+  - botanical-data
+  - open-dataset
+  - india
