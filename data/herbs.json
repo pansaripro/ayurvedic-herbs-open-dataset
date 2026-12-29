@@ -1,0 +1,116 @@
+[
+  {
+    "id": "ashwagandha",
+    "common_name": "Ashwagandha",
+    "hindi_name": "अश्वगंधा (Ashwagandha)",
+    "botanical_name": "Withania somnifera",
+    "family": "Solanaceae",
+    "part_used": "Root",
+    "forms": [
+      "Whole dried root",
+      "Single-ingredient root powder"
+    ],
+    "ayurvedic_properties": {
+      "rasa": [
+        "Tikta (Bitter)",
+        "Kashaya (Astringent)",
+        "Madhura (Sweet)"
+      ],
+      "guna": [
+        "Laghu (Light)",
+        "Snigdha (Unctuous)"
+      ],
+      "virya": "Ushna (Heating)",
+      "vipaka": "Madhura (Sweet)"
+    },
+    "storage": "Store in an airtight, moisture-free container away from direct sunlight.",
+    "notes": "Commonly cultivated across India as a dryland/intercrop medicinal root; raw root powder differs from standardized extracts.",
+    "source_url": "https://pansaripro.com/product/pure-ashwagandha-powder/",
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "choti-harad",
+    "common_name": "Choti Harad (Chebulic Myrobalan)",
+    "hindi_name": "छोटी हरड़ (Choti Harad)",
+    "botanical_name": "Terminalia chebula",
+    "family": "Combretaceae",
+    "part_used": "Fruit (small/immature dried fruit)",
+    "forms": [
+      "Whole dried fruit",
+      "Fine powder"
+    ],
+    "ayurvedic_properties": {
+      "rasa": [
+        "Kashaya",
+        "Amla",
+        "Madhura",
+        "Katu",
+        "Tikta"
+      ],
+      "guna": [
+        "Laghu (Light)",
+        "Ruksha (Dry)"
+      ],
+      "virya": "Ushna (Heating)",
+      "vipaka": "Madhura (Sweet)"
+    },
+    "storage": "Keep tightly sealed in a cool, dry place to prevent moisture clumping.",
+    "notes": "One of the three fruits used in classical Triphala formulations.",
+    "source_url": "https://pansaripro.com/shop",
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "shatavari",
+    "common_name": "Shatavari",
+    "hindi_name": "शतावरी (Shatavari)",
+    "botanical_name": "Asparagus racemosus",
+    "family": "Asparagaceae",
+    "part_used": "Tuberous root",
+    "forms": [
+      "Dried root pieces",
+      "Single-ingredient root powder"
+    ],
+    "ayurvedic_properties": {
+      "rasa": [
+        "Madhura (Sweet)",
+        "Tikta (Bitter)"
+      ],
+      "guna": [
+        "Guru (Heavy)",
+        "Snigdha (Unctuous)"
+      ],
+      "virya": "Sheeta (Cooling)",
+      "vipaka": "Madhura (Sweet)"
+    },
+    "storage": "Store in an airtight jar away from humidity and heat.",
+    "notes": "Naturally hygroscopic powder; airtight packaging helps maintain texture.",
+    "source_url": "https://pansaripro.com/shop",
+    "last_updated": "2026-12-30"
+  },
+  {
+    "id": "triphala",
+    "common_name": "Triphala",
+    "hindi_name": "त्रिफला (Triphala)",
+    "botanical_name": "Emblica officinalis, Terminalia bellirica, Terminalia chebula",
+    "family": "Phyllanthaceae / Combretaceae",
+    "part_used": "Dried fruits (Amla, Bibhitaki, Haritaki)",
+    "forms": [
+      "Blended herbal powder"
+    ],
+    "ayurvedic_properties": {
+      "rasa": [
+        "Five tastes excluding Lavana (Salty)"
+      ],
+      "guna": [
+        "Laghu (Light)",
+        "Ruksha (Dry)"
+      ],
+      "virya": "Balanced / mildly Ushna depending on ratio",
+      "vipaka": "Madhura (Sweet)"
+    },
+    "storage": "Store in a clean, dry, airtight container away from moisture.",
+    "notes": "Traditional three-fruit blend widely referenced in classical Ayurvedic texts.",
+    "source_url": "https://pansaripro.com/shop",
+    "last_updated": "2026-12-30"
+  }
+]
