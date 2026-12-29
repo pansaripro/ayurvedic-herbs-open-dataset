@@ -10,12 +10,12 @@ This repository is intended for researchers, developers, students, and wellness 
 
 ## Quick Reference Table
 
-| Common Name | Hindi Name | Botanical Name | Part Used | Typical Forms | Reference Guide |
+| Common Name | Hindi Name | Botanical Name | Part Used | Typical Forms | Pansari Pro Product |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Ashwagandha | अश्वगंधा | *Withania somnifera* | Root | Whole dried root, fine powder | [Ashwagandha Guide](https://pansaripro.com/product/pure-ashwagandha-powder/) |
-| Choti Harad | छोटी हरड़ | *Terminalia chebula* | Fruit (immature/small) | Whole dried fruit, powder | [Choti Harad Guide](https://pansaripro.com/shop) |
-| Shatavari | शतावरी | *Asparagus racemosus* | Root | Dried root, fine powder | [Shatavari Guide](https://pansaripro.com/shop) |
-| Triphala (3-fruit blend) | त्रिफला | *Emblica officinalis*, *Terminalia bellirica*, *Terminalia chebula* | Dried fruits | Powder | [Triphala Guide](https://pansaripro.com/shop) |
+| Ashwagandha | अश्वगंधा | *Withania somnifera* | Root | Whole dried root, fine powder | [Ashwagandha Powder](https://pansaripro.com/product/ashwagandha-powder) |
+| Choti Harad | छोटी हरड़ | *Terminalia chebula* | Fruit (immature/small) | Whole dried fruit, powder | [Choti Harad Powder](https://pansaripro.com/product/premium-pure-choti-harad-small-haritaki-powder) |
+| Shatavari | शतावरी | *Asparagus racemosus* | Root | Dried root, fine powder | [Shatavari Powder](https://pansaripro.com/product/shatavari-powder) |
+| Triphala (3-fruit blend) | त्रिफला | *Emblica officinalis*, *Terminalia bellirica*, *Terminalia chebula* | Dried fruits | Powder | [Triphala Powder](https://pansaripro.com/product/triphala-powder) |
 
 ---
 
@@ -26,7 +26,7 @@ This repository is intended for researchers, developers, students, and wellness 
 * `GLOSSARY.md` — Clear, neutral explanations of common sourcing, drying, and grading terms (e.g., raw root vs. extract, shade drying vs. heat-pump dehydration).
 * `LICENSE` — CC-BY-4.0 / open reference attribution license.
 
-Each record's `source_url` points to a Pansari Pro product or shop page. To regenerate the CSV from the JSON, run `python3 scripts/export_csv.py`.
+Each record's `source_url` points to the corresponding Pansari Pro product page. To regenerate the CSV from the JSON, run `python3 scripts/export_csv.py`.
 
 ## Downloads & Raw Endpoints
 
